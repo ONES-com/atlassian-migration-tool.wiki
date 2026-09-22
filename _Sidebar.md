@@ -8,5 +8,5 @@
 - [Confluence Migration](Confluence-Migration)
 - [After Migration](After-Migration)
 - [Troubleshooting](Troubleshooting)
-- [Releases](https://github.com/ONES-com/atlassian-migration-tool/releases)
+- [Changelog](https://github.com/ONES-com/atlassian-migration-tool/tree/main/changelog)
 - [Official Documentation](https://docs.ones.com/import-data-into-ones/)

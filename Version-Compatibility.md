@@ -6,7 +6,7 @@ The current public guidance is:
 - Recommended ONES version: 6.100.6 or later
 - Public package: Linux AMD64
 
-Download the current package from [GitHub Releases](https://github.com/ONES-com/atlassian-migration-tool/releases/latest).
+To obtain the appropriate package and confirm compatibility with your environment, [contact ONES](https://ones.com/contact_us/migration/?utm_campaign=github-ones-com&utm_source=github&utm_medium=onesgithub&utm_content=ONESMigrationTool).
 
 For migration to ONES Cloud, [contact ONES](https://ones.com/contact_us/migration).
 

@@ -2,7 +2,7 @@
 
 ## Confluence Server or Data Center
 
-1. Download the current Linux AMD64 package from [GitHub Releases](https://github.com/ONES-com/atlassian-migration-tool/releases/latest).
+1. [Contact ONES](https://ones.com/contact_us/migration/?utm_campaign=github-ones-com&utm_source=github&utm_medium=onesgithub&utm_content=ONESMigrationTool) to obtain the appropriate Linux AMD64 package and confirm compatibility with your environment.
 2. Confirm the [version, infrastructure, and network requirements](Infrastructure-and-Network-Requirements).
 3. Prepare the database type, JDBC URL, username, password, Confluence version, and attachment path.
 4. Start the migration tool and choose the Confluence product type.

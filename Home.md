@@ -10,9 +10,9 @@ Use this Wiki as a task-oriented companion to the [official Jira & Confluence Mi
 4. Run a [Jira Migration](Jira-Migration) or [Confluence Migration](Confluence-Migration)
 5. Complete the [Post-Migration Steps](After-Migration)
 
-## Download
+## Availability
 
-Download the current package directly from [GitHub Releases](https://github.com/ONES-com/atlassian-migration-tool/releases/latest).
+The ONES Migration Tool is provided for supported ONES Self-Hosted migration projects. To obtain the appropriate package and confirm compatibility with your environment, [contact ONES](https://ones.com/contact_us/migration/?utm_campaign=github-ones-com&utm_source=github&utm_medium=onesgithub&utm_content=ONESMigrationTool).
 
 ## Need Help?
 

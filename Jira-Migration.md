@@ -2,7 +2,7 @@
 
 ## Before You Start
 
-1. Download the current Linux AMD64 package from [GitHub Releases](https://github.com/ONES-com/atlassian-migration-tool/releases/latest).
+1. [Contact ONES](https://ones.com/contact_us/migration/?utm_campaign=github-ones-com&utm_source=github&utm_medium=onesgithub&utm_content=ONESMigrationTool) to obtain the appropriate Linux AMD64 package and confirm compatibility with your environment.
 2. Confirm the [version, infrastructure, and network requirements](Infrastructure-and-Network-Requirements).
 3. Prepare a full Jira data backup as described in the [Migration Tool Guide](https://docs.ones.com/import-data-into-ones/migration-tool-guide/#4-pre-migration-data-preparation).
 4. Review [API, backup package, and database migration methods](https://docs.ones.com/import-data-into-ones/migration-methods/).
