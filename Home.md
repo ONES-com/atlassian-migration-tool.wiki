@@ -12,10 +12,12 @@ Use this Wiki as a task-oriented companion to the [official Jira & Confluence Mi
 
 ## Availability
 
+The current release is **v7.43.0 for Linux AMD64**, published on **2026-10-15**. ONES **7.21.0 or later** is recommended for this release.
+
 The ONES Migration Tool is provided for supported ONES Self-Hosted migration projects. To obtain the appropriate package and confirm compatibility with your environment, [contact ONES](https://ones.com/contact_us/migration/?utm_campaign=github-ones-com&utm_source=github&utm_medium=onesgithub&utm_content=ONESMigrationTool).
 
 ## Need Help?
 
-- Use [Discussions](https://github.com/ONES-com/atlassian-migration-tool/discussions) for questions and planning.
+- [Contact ONES](https://ones.com/contact_us/migration/?utm_campaign=github-ones-com&utm_source=github&utm_medium=onesgithub&utm_content=ONESMigrationTool) for migration questions, planning guidance, and general feedback.
 - Use [Issues](https://github.com/ONES-com/atlassian-migration-tool/issues) for reproducible problems.
 - [Contact ONES](https://ones.com/contact_us/migration) for customer-specific or sensitive migration assistance.

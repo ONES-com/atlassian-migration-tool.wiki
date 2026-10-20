@@ -1,13 +1,16 @@
 # Version Compatibility
 
-The current public guidance is:
+## Current Release
 
+- Migration Tool: [v7.43.0](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v7.43.0), published on 2026-10-15
 - Target deployment: ONES Self-Hosted
-- Recommended ONES version: 6.100.6 or later
+- Recommended ONES version: 7.21.0 or later
 - Public package: Linux AMD64
 
-To obtain the appropriate package and confirm compatibility with your environment, [contact ONES](https://ones.com/contact_us/migration/?utm_campaign=github-ones-com&utm_source=github&utm_medium=onesgithub&utm_content=ONESMigrationTool).
+This is the version-specific recommendation in the published release notes, not a statement of the minimum supported ONES version. [Contact ONES](https://ones.com/contact_us/migration/?utm_campaign=github-ones-com&utm_source=github&utm_medium=onesgithub&utm_content=ONESMigrationTool) to confirm compatibility with your environment, especially if your target ONES version is earlier than 7.21.0.
 
-For migration to ONES Cloud, [contact ONES](https://ones.com/contact_us/migration).
+For historical tool versions, check the corresponding [changelog entry](https://github.com/ONES-com/atlassian-migration-tool/tree/main/changelog) and confirm which package you are using. The v7.30.0 package updated on 2026-10-08 also recommends ONES 7.21.0 or later.
 
-Always verify the latest requirements in the [Migration Tool Guide](https://docs.ones.com/import-data-into-ones/migration-tool-guide/) before starting a migration.
+For migration to ONES Cloud, contact ONES for assistance.
+
+Follow the [Migration Tool Guide](https://docs.ones.com/import-data-into-ones/migration-tool-guide/) for the operating procedure and use the release-specific recommendation above when checking the target ONES version.
