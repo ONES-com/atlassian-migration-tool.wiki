@@ -2,7 +2,7 @@
 
 ## Current Release
 
-- Migration Tool: [v7.43.0](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v7.43.0), published on 2026-10-15
+- Migration Tool: [v7.46.1](https://github.com/ONES-com/atlassian-migration-tool/releases/tag/v7.46.1), published on 2026-11-02
 - Target deployment: ONES Self-Hosted
 - Recommended ONES version: 7.21.0 or later
 - Public package: Linux AMD64

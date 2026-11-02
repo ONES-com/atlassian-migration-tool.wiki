@@ -28,6 +28,6 @@ During startup, choose `jira`, select the HTTP port, and specify a cache path wi
 5. Select the target team and projects.
 6. Map issue types, fields, email suffixes, and users.
 7. Review the configuration and start the migration.
-8. Complete the [post-migration steps](After-Migration).
+8. Complete the [post-migration steps](After-Migration), including [Jira form and workflow verification](After-Migration#verify-jira-forms-and-workflows).
 
 For Jira Cloud migrations, [contact ONES](https://ones.com/contact_us/migration) before starting.
