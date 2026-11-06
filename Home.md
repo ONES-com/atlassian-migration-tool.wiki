@@ -2,6 +2,9 @@
 
 Use this Wiki as a task-oriented companion to the [official Jira & Confluence Migration documentation](https://docs.ones.com/import-data-into-ones/).
 
+> [!NOTE]
+> 🎉 Starting with v3.0.0, ONES Migration Tool uses an independent versioning scheme.
+
 ## Start Here
 
 1. [Choose Your Migration Path](Choose-Your-Migration-Path)
@@ -12,7 +15,7 @@ Use this Wiki as a task-oriented companion to the [official Jira & Confluence Mi
 
 ## Availability
 
-The current release is **v7.46.1 for Linux AMD64**, published on **2026-11-02**. ONES **7.21.0 or later** is recommended for this release.
+The current release is **v3.0.1 for Linux AMD64**, published on **2026-11-06**. It requires **ONES Self-Hosted 7.80.0 or later**. The tool checks the ONES version at login and blocks connections to earlier versions. See [Version Compatibility](Version-Compatibility) before starting.
 
 The ONES Migration Tool is provided for supported ONES Self-Hosted migration projects. To obtain the appropriate package and confirm compatibility with your environment, [contact ONES](https://ones.com/contact_us/migration/?utm_campaign=github-ones-com&utm_source=github&utm_medium=onesgithub&utm_content=ONESMigrationTool).
 

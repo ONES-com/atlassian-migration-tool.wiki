@@ -5,7 +5,7 @@ Complete this checklist before starting a migration.
 ## Target Environment
 
 - [ ] ONES is Self-Hosted.
-- [ ] The target ONES version has been checked against [Version Compatibility](Version-Compatibility). ONES 7.21.0 or later is recommended for Migration Tool v7.46.1; confirm compatibility with ONES before using an earlier target version.
+- [ ] The target ONES version meets the requirements in [Version Compatibility](Version-Compatibility). Migration Tool v3.0.1 requires ONES 7.80.0 or later; connections to earlier versions are blocked at login.
 - [ ] A non-production environment is available for migration testing.
 
 ## Migration Tool Host
